@@ -1,0 +1,19 @@
+{
+  "model": "sklearn_LogReg_sparse_sampled",
+  "train_n": 20000,
+  "test_n": 5000,
+  "roc_auc": 0.678578416721676,
+  "pr_auc": 0.512687646552009,
+  "f1": 0.45734767025089607,
+  "accuracy": 0.6972,
+  "precision": 0.575812274368231,
+  "recall": 0.3793103448275862,
+  "confusion": {
+    "tp": 638,
+    "tn": 2848,
+    "fp": 470,
+    "fn": 1044
+  },
+  "time_sec": 1.3279139995574951,
+  "note": "Single-node scikit-learn baseline using sampled data + sparse CSR to fit 8GB RAM."
+}
